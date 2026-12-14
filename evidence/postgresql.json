@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-14",
+  "engine": "PostgreSQL 18.7 (1a43115) on aarch64-unknown-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit",
+  "environment": "Existing isolated non-production acceptance branch; synthetic fixture only. All DDL, roles and rows created in an exception-backed subtransaction and rolled back. Direct SQL executed with SET LOCAL ROLE as restricted NOLOGIN actors.",
+  "result": "PASS",
+  "schema_rolled_back": true,
+  "private_rolled_back": true,
+  "roles_rolled_back": true,
+  "separate_readback_absent": true,
+  "force_rls_tables": 3,
+  "roles_sha": "2fd9aef9258b78213cea3766102fe06e050314ea536978d4fea3a20c88dde7b8",
+  "identity_sha": "0fc4c591bf587f1ca8a0affaf113b429f4761d538d3e117d70160e9d5b727d5e",
+  "core_sha": "2bd46f7e7860aec6fb12c2de5ab2bf28e52c8e700602110e3a0e8a405f10e6fb",
+  "test_sha": "d42d64380ab3124695d9e16ffc6a96b3613b953672102f59a6b0c965e480521d",
+  "note": "Selected fields from actual SQL tool response, without private branch metadata. The server calculated SHA-256 of the exact executed SQL strings. Author test, not independent audit. Runtime actual separate LOGIN sessions and HTTP integration were not run in this environment."
+}
