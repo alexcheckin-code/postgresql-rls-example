@@ -1,0 +1,10 @@
+{
+ "engine":"PostgreSQL 18.7 (1a43115)",
+ "environment":"Existing non-default acceptance branch, synthetic fixture, restricted SET LOCAL ROLE; no independent LOGIN sessions",
+ "preflight":{"schemas_free":true,"roles_free":true},
+ "author":{"author_exact":"PASS","force":3,"hashes_match":true,"rolled_back":true},
+ "independent":{"negative_checks":"PASS","constraint_states":["23503","23503","23503","23503"],"mutation_states":["23505","23503"],"permissive_mutation_detected":true,"rolled_back":true},
+ "plan_excerpt":{"Node Type":"Seq Scan","Relation Name":"tasks","Actual Rows":1.00,"Rows Removed by Filter":1,"Actual Total Time":0.084,"Planning Time":0.156,"Execution Time":0.124,"project_subplan":{"Actual Rows":1.00,"Rows Removed by Filter":1}},
+ "separate_catalog_readback":{"schemas_absent":true,"roles_absent":true},
+ "receipt_note":"Transcribed selected fields from actual connector results, not a signed raw server log. The SQL generators reconstruct the executed logic from exact archive bytes; the generated replay files themselves were not re-executed. Timings are for one tiny fixture, not load-test performance."
+}
