@@ -1,0 +1,16 @@
+{
+  "sourceCommit": "0b91c9408c349c0d30b978b1ef560a0c07f78c9f",
+  "run": 49792544231,
+  "job": 153403552012,
+  "engine": "PostgreSQL 18.7",
+  "syntheticProjects": 2000,
+  "syntheticTasks": 100000,
+  "existingTasks": 1,
+  "ownerVisible": 50001,
+  "revokedViewerVisible": 0,
+  "ownerCountExplainExecutionMs": 141.815,
+  "ownerCountExplainPlanningMs": 0.373,
+  "administratorFixtureInsertMs": 981.006,
+  "result": "PASS",
+  "limitations": "Single synthetic query, no concurrent throughput test or application/API security acceptance. Selected fields from GitHub Actions log."
+}
