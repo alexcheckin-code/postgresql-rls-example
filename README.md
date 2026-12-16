@@ -22,3 +22,9 @@ The audit replay scripts were reconstructed by the reviewer from the tested logi
 ## Scope and limits
 
 This is a database-layer case, not a deployed application or a passed full security audit. Tests use synthetic rows and SET LOCAL ROLE, not separate authenticated LOGIN sessions. Direct arbitrary SQL can disclose counts of filtered rows through query plans. In an application, keep database credentials and arbitrary SQL execution private; verify authorization across real HTTP endpoints. Next.js build, real HTTP and browser tests, concurrent revocation, separate logins and Supabase Auth/PostgREST were not verified. The original full application was rejected for public acceptance. This archive intentionally excludes that unaccepted application, private project information and credentials. All four SQL files remain unchanged; the audit evidence pertains to the original version, not independent acceptance of the repaired application.
+
+## Automated verification (audit remediation)
+
+The CI workflow creates a disposable PostgreSQL 18.7 container with no published network ports, runs both replay scripts, checks the embedded SQL against the canonical source files, and tests separate password-authenticated database sessions. Its output is current evidence only when the run succeeds at this exact commit. No production cluster is used. PostgreSQL snapshot semantics mean that an existing repeatable-read transaction may retain old access until its transaction ends; this sample does not promise instantaneous revocation of previously visible data. Arbitrary SQL access is outside the confidentiality boundary.
+
+`evidence/original-SHA256SUMS` is the manifest of the original audited archive, not the revised repository. The Git commit identifies the revised files.
